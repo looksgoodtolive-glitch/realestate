@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCD Group Gayrimenkul | Lüks Gayrimenkul & Yatırım</title>
+    <meta name="description"
+        content="İzmir ve Ege Bölgesinde lüks villalar, rezidanslar ve ticari gayrimenkul çözümleri.">
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========== LOADER ========== -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-text">
+                <span class="loader-letter">M</span>
+                <span class="loader-letter">C</span>
+                <span class="loader-letter">D</span>
+            </div>
+            <div class="loader-image-box">
+                <img src="favicon.png" alt="MCD Group Logo">
+            </div>
+            <div class="loader-text">
+                <span class="loader-letter">G</span>
+                <span class="loader-letter">R</span>
+                <span class="loader-letter">O</span>
+                <span class="loader-letter">U</span>
+                <span class="loader-letter">P</span>
+            </div>
+        </div>
+        <div class="loader-progress">
+            <div class="loader-progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/brand/logo.png" alt="MCD Group Logo">
+                <span>MCD GROUP Gayrimenkul</span>
+            </a>
+            <div class="nav-links">
+                <a href="portfolio.html">Tüm İlanlar</a>
+                <a href="#about">Hakkımızda</a>
+                <a href="#team">Ekibimiz</a>
+                <a href="#gallery">Galeri</a>
+                <a href="#contact" class="nav-cta">İletişim</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=2070&auto=format&fit=crop"
+                alt="Luxury Architecture">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Luxury Real Estate</p>
+            <h1 class="hero-title">
+                <span>Yaşam Sanatını</span>
+                <span>Yeniden Tanımlıyoruz</span>
+            </h1>
+            <a href="#projects" class="hero-btn">Projeleri Keşfet</a>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="hero-scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== INFINITE SLIDER ========== -->
+    <section class="slider-section">
+        <div class="slider-track">
+            <div class="slider-item"><img src="assets/listings/ilan-1/thumb.jpg" alt="Seferihisar Villa" loading="lazy">
+            </div>
+            <div class="slider-item"><img src="assets/listings/ilan-2/thumb.jpg" alt="Urla Çeşmealtı Villa"
+                    loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-3/thumb.jpg" alt="Hoffman Suits Daire"
+                    loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-4/thumb.png" alt="Urla Bademler Villa"
+                    loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-5/thumb.jpg" alt="Milas Arsa" loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-7/thumb.png" alt="Dasif Vista Daire" loading="lazy">
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="slider-item"><img src="assets/listings/ilan-1/thumb.jpg" alt="Seferihisar Villa" loading="lazy">
+            </div>
+            <div class="slider-item"><img src="assets/listings/ilan-2/thumb.jpg" alt="Urla Çeşmealtı Villa"
+                    loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-3/thumb.jpg" alt="Hoffman Suits Daire"
+                    loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-4/thumb.png" alt="Urla Bademler Villa"
+                    loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-5/thumb.jpg" alt="Milas Arsa" loading="lazy"></div>
+            <div class="slider-item"><img src="assets/listings/ilan-7/thumb.png" alt="Dasif Vista Daire" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MISSION / MANIFESTO ========== -->
+    <section class="mission" id="about">
+        <div class="mission-container">
+            <p class="mission-text" id="missionText">
+                MCD Group Gayrimenkul olarak sadece gayrimenkul danışmanlığı yapmıyoruz; hayalinizdeki yaşamı gerçeğe
+                dönüştürüyoruz. Her emlakta mükemmellik arayışı, her portföyde güvenilir yaklaşım. Sizin için sadece bir
+                mülk değil, geleceğinize değer katan bir yatırım sunuyoruz.
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS / SHOWROOM ========== -->
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <span class="section-tag">Portföy</span>
+            <h2 class="section-title">Signature Projects</h2>
+            <p class="section-subtitle">Keşfedilmeyi bekleyen mimari başyapıtlar</p>
+        </div>
+
+        <div class="accordion">
+            <!-- Project 1 -->
+            <div class="accordion-item active" style="--bg-image: url('assets/listings/ilan-1/thumb.jpg')">
+                <div class="accordion-header">
+                    <span class="accordion-number">01</span>
+                    <span class="accordion-category">KİRALIK</span>
+                </div>
+                <div class="accordion-content">
+                    <h3 class="accordion-title">HAVUZLU SİTEDE LÜKS TAŞ VİLLA</h3>
+                    <p class="accordion-desc">Doğayla iç içe, tatil köyü konforu.</p>
+                    <div class="accordion-specs">
+                        <div class="spec"><span>Alan</span><strong>240 m²</strong></div>
+                        <div class="spec"><span>Oda</span><strong>4+2</strong></div>
+                        <div class="spec"><span>Konum</span><strong>Seferihisar, İzmir</strong></div>
+                    </div>
+                    <div class="accordion-tags">
+                        <span class="tag">Özel Bahçe</span>
+                        <span class="tag">Müstakil Yaşam</span>
+                        <span class="tag">Site Havuzu</span>
+                    </div>
+                    <a href="ilanlar/ilan-1.html" class="accordion-link">Detayları Gör</a>
+                </div>
+                <div class="accordion-icon">+</div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="accordion-item" style="--bg-image: url('assets/listings/ilan-2/thumb.jpg')">
+                <div class="accordion-header">
+                    <span class="accordion-number">02</span>
+                    <span class="accordion-category">SATILIK</span>
+                </div>
+                <div class="accordion-content">
+                    <h3 class="accordion-title">URLA ÇEŞMEALTI'NDA HAVUZLU VİLLA</h3>
+                    <p class="accordion-desc">Denizle iç içe triplex yaşam.</p>
+                    <div class="accordion-specs">
+                        <div class="spec"><span>Alan</span><strong>203 m²</strong></div>
+                        <div class="spec"><span>Oda</span><strong>4+2</strong></div>
+                        <div class="spec"><span>Konum</span><strong>Urla, İzmir</strong></div>
+                    </div>
+                    <div class="accordion-tags">
+                        <span class="tag">3 Banyo</span>
+                        <span class="tag">Geniş Teras</span>
+                        <span class="tag">Denize 450m</span>
+                    </div>
+                    <a href="ilanlar/ilan-2.html" class="accordion-link">Detayları Gör</a>
+                </div>
+                <div class="accordion-icon">+</div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="accordion-item" style="--bg-image: url('assets/listings/ilan-3/thumb.jpg')">
+                <div class="accordion-header">
+                    <span class="accordion-number">03</span>
+                    <span class="accordion-category">KİRALIK</span>
+                </div>
+                <div class="accordion-content">
+                    <h3 class="accordion-title">HOFFMAN SUITS'TE 2+1 DAİRE</h3>
+                    <p class="accordion-desc">Seferihisar Camikebir'de modern yaşam.</p>
+                    <div class="accordion-specs">
+                        <div class="spec"><span>Alan</span><strong>95 m²</strong></div>
+                        <div class="spec"><span>Oda</span><strong>2+1</strong></div>
+                        <div class="spec"><span>Konum</span><strong>Seferihisar, İzmir</strong></div>
+                    </div>
+                    <div class="accordion-tags">
+                        <span class="tag">Yerden Isıtma</span>
+                        <span class="tag">Modern Site</span>
+                        <span class="tag">2025 Yapımı</span>
+                    </div>
+                    <a href="ilanlar/ilan-3.html" class="accordion-link">Detayları Gör</a>
+                </div>
+                <div class="accordion-icon">+</div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="accordion-item" style="--bg-image: url('assets/listings/ilan-4/thumb.png')">
+                <div class="accordion-header">
+                    <span class="accordion-number">04</span>
+                    <span class="accordion-category">SATILIK</span>
+                </div>
+                <div class="accordion-content">
+                    <h3 class="accordion-title">URLA BADEMLER'DE MÜSTAKİL VİLLA</h3>
+                    <p class="accordion-desc">Doğayla iç içe prestijli bir yaşam.</p>
+                    <div class="accordion-specs">
+                        <div class="spec"><span>Alan</span><strong>240 m²</strong></div>
+                        <div class="spec"><span>Oda</span><strong>4+2</strong></div>
+                        <div class="spec"><span>Konum</span><strong>Urla, İzmir</strong></div>
+                    </div>
+                    <div class="accordion-tags">
+                        <span class="tag">Isı Pompası</span>
+                        <span class="tag">1029 m² Arsa</span>
+                        <span class="tag">Şömine</span>
+                    </div>
+                    <a href="ilanlar/ilan-4.html" class="accordion-link">Detayları Gör</a>
+                </div>
+                <div class="accordion-icon">+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TEAM SECTION ========== -->
+    <section class="team" id="team">
+        <div class="section-header">
+            <span class="section-tag">Ekibimiz</span>
+            <h2 class="section-title">Leadership Team</h2>
+            <p class="section-subtitle">Vizyoner liderlik, kusursuz uygulama</p>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="team-member-image">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop"
+                        alt="CEO">
+                </div>
+                <div class="team-member-info">
+                    <h4>Mahmut Can Doğan</h4>
+                    <span>Kurucu</span>
+                    <p>İzmir ve Ege Bölgesi'nin en prestijli gayrimenkul portföyünü oluşturan vizyoner lider. Müşteri
+                        memnuniyeti odaklı yaklaşımıyla sektöre yön veriyor.</p>
+                </div>
+            </div>
+
+            <div class="team-member">
+                <div class="team-member-image">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop"
+                        alt="COO">
+                </div>
+                <div class="team-member-info">
+                    <h4>Vatancan Kuru</h4>
+                    <span>Gayrimenkul Danışmanı</span>
+                    <p>Lüks gayrimenkul sektöründeki derin bilgisi ve müşteri odaklı yaklaşımıyla hayalleri gerçeğe
+                        dönüştürüyor.</p>
+                </div>
+            </div>
+
+            <div class="team-member">
+                <div class="team-member-image">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=800&auto=format&fit=crop"
+                        alt="CFO">
+                </div>
+                <div class="team-member-info">
+                    <h4>Mehmet Ali Gül</h4>
+                    <span>Gayrimenkul Danışmanı</span>
+                    <p>Piyasa analizleri ve yatırım danışmanlığı konusundaki uzmanlığıyla müşterilerine en değerli
+                        fırsatları sunuyor.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <span class="section-tag">Portfolyo</span>
+            <h2 class="section-title">Selected Works</h2>
+            <p class="section-subtitle">MCD Group Arşivi</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-col gallery-col-left">
+                <div class="gallery-item">
+                    <img src="assets/listings/ilan-2/gallery/g1.png" alt="Urla Çeşmealtı Villa" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Luxury Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/listings/ilan-3/gallery/g2.png" alt="Hoffman Suits" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Modern Living</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/listings/ilan-4/gallery/g3.png" alt="Urla Bademler" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Ocean View</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-col gallery-col-right">
+                <div class="gallery-item">
+                    <img src="assets/listings/ilan-2/gallery/g4.png" alt="Urla Villa" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Penthouse Suite</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/listings/ilan-3/gallery/g5.png" alt="Seferihisar" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Skyline Tower</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/listings/ilan-6/gallery/g6.png" alt="Luwi Residence" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Garden Estate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-tag">İletişim</span>
+                <h2 class="section-title">Hayalinizdeki Evi<br>Birlikte Bulalım</h2>
+                <p>Lüks yaşam alanlarımız hakkında bilgi almak ve özel randevu talep etmek için bizimle iletişime geçin.
+                </p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-label">Adres</span>
+                        <a href="https://www.google.com/maps/place/Atatürk,+555.+Sk.+No:4+D:1,+35310+Güzelbaçe/İzmir"
+                            target="_blank" class="contact-value"
+                            style="cursor: pointer; text-decoration: none; color: inherit;">
+                            Atatürk, 555. Sk. No:4 D:1, 35310 Güzelbaçe/İzmir
+                        </a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Telefon</span>
+                        <a href="tel:+905322746735" class="contact-value"
+                            style="cursor: pointer; text-decoration: none; color: inherit;">
+                            0 532 274 6735
+                        </a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">E-posta</span>
+                        <span class="contact-value">mcdgroupgayrimenkul@gmail.com</span>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <a href="https://www.instagram.com/mcdgroupgayrimenkul/" target="_blank"
+                        class="social-link">Instagram</a>
+                </div>
+            </div>
+
+            <form class="contact-form" action="https://formspree.io/f/xanyazea" method="POST">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Adınız Soyadınız" required
+                        oninvalid="this.setCustomValidity('Lütfen adınızı ve soyadınızı girin')"
+                        oninput="this.setCustomValidity('')">
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="E-posta Adresiniz" required
+                        oninvalid="this.setCustomValidity('Lütfen geçerli bir e-posta adresi girin')"
+                        oninput="this.setCustomValidity('')">
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Telefon Numaranız">
+                </div>
+
+                <div class="form-group">
+                    <textarea name="message" placeholder="Mesajınız" rows="4"></textarea>
+                </div>
+                <button type="submit" class="form-submit">Gönder</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>MCD GROUP Gayrimenkul</h3>
+                <p>Lüks Gayrimenkul & Yatırım</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">Hakkımızda</a>
+                <a href="#team">Ekibimiz</a>
+                <a href="#contact">İletişim</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 MCD Group. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

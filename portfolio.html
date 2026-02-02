@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tüm İlanlar | MCD Group Gayrimenkul</title>
+    <meta name="description"
+        content="İzmir ve Ege Bölgesinde lüks villalar, rezidanslar ve ticari gayrimenkul çözümleri.">
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="portfolio-page">
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="header header--dark">
+        <nav class="nav">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/brand/logo.png" alt="MCD Group Logo">
+                <span>MCD GROUP Gayrimenkul</span>
+            </a>
+            <div class="nav-links">
+                <a href="portfolio.html" class="active">Tüm İlanlar</a>
+                <a href="index.html#about">Hakkımızda</a>
+                <a href="index.html#team">Ekibimiz</a>
+                <a href="index.html#gallery">Galeri</a>
+                <a href="index.html#contact" class="nav-cta">İletişim</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ========== PORTFOLIO HERO ========== -->
+    <section class="portfolio-hero">
+        <div class="portfolio-hero-content">
+            <span class="section-tag">Portföy</span>
+            <h1 class="portfolio-hero-title">Tüm İlanlar</h1>
+            <p class="portfolio-hero-desc">Lüks yaşam alanlarımızı keşfedin. Her biri özenle tasarlanmış, benzersiz
+                yatırım fırsatları.</p>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO FILTERS ========== -->
+    <section class="portfolio-filters">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Tümü</button>
+            <button class="filter-btn" data-filter="kiralik">Kiralık</button>
+            <button class="filter-btn" data-filter="satilik">Satılık</button>
+        </div>
+        <div class="filter-count">
+            <span id="filterCount">8</span> ilan gösteriliyor
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO GRID (9 Cards - 3x3) ========== -->
+    <section class="portfolio-grid-section">
+        <div class="portfolio-grid">
+
+            <!-- Card 1 -->
+            <a href="ilanlar/ilan-1.html" class="portfolio-card" data-category="kiralik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-1/thumb.jpg" alt="Bosphorus Pearl">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">KİRALIK</span>
+                    <h3 class="portfolio-card-title">HAVUZLU SİTEDE LÜKS TAŞ VİLLA</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Seferihisar, İzmir</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 2 -->
+            <a href="ilanlar/ilan-2.html" class="portfolio-card" data-category="satilik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-2/thumb.jpg" alt="Urla Çeşmealtı Villa">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">SATILIK</span>
+                    <h3 class="portfolio-card-title">URLA ÇEŞMEALTI'NDA HAVUZLU VİLLA</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Urla, İzmir</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 3 -->
+            <a href="ilanlar/ilan-3.html" class="portfolio-card" data-category="satilik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-3/thumb.jpg" alt="Hoffman Suits Daire">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">KİRALIK</span>
+                    <h3 class="portfolio-card-title">HOFFMAN SUITS'TE 2+1 DAİRE</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Seferihisar, İzmir</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 4 -->
+            <a href="ilanlar/ilan-4.html" class="portfolio-card" data-category="satilik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-4/thumb.png" alt="Urla Bademler Villa">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">SATILIK</span>
+                    <h3 class="portfolio-card-title">URLA BADEMLER'DE MÜSTAKİL VİLLA</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Urla, İzmir</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 5 -->
+            <a href="ilanlar/ilan-5.html" class="portfolio-card" data-category="satilik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-5/thumb.jpg" alt="Milas Arsa">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">SATILIK</span>
+                    <h3 class="portfolio-card-title">MİLAS'TA VİLLA İMARLI ARSA</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Milas, Muğla</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 6 -->
+            <a href="ilanlar/ilan-6.html" class="portfolio-card" data-category="satilik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-6/thumb.png" alt="Luwi Residence">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">SATILIK</span>
+                    <h3 class="portfolio-card-title">LUWI RESIDENCE'TA SATILIK DAİRE</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Seferihisar, İzmir</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 7 -->
+            <a href="ilanlar/ilan-7.html" class="portfolio-card" data-category="satilik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-7/thumb.png" alt="Dasif Vista">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">SATILIK</span>
+                    <h3 class="portfolio-card-title">DASİF VISTA'DA MANZARALI DAİRE</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Bayraklı, İzmir</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 8 -->
+            <a href="ilanlar/ilan-8.html" class="portfolio-card" data-category="satilik">
+                <div class="portfolio-card-image">
+                    <img src="assets/listings/ilan-8/thumb.png" alt="MCD Group Özel Koleksiyon" loading="lazy">
+                </div>
+                <div class="portfolio-card-content">
+                    <span class="portfolio-card-tag">YAKINDA</span>
+                    <h3 class="portfolio-card-title">MCD GROUP ÖZEL KOLEKSİYON</h3>
+                    <div class="portfolio-card-meta">
+                        <span class="location">Bodrum, Muğla</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="portfolio-cta">
+        <div class="portfolio-cta-content">
+            <h2>Hayalinizdeki Evi Birlikte Bulalım</h2>
+            <p>Özel danışmanlık hizmetimizden yararlanmak için bizimle iletişime geçin.</p>
+            <a href="index.html#contact" class="portfolio-cta-btn">İletişime Geç</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>MCD GROUP Gayrimenkul</h3>
+                <p>Lüks Gayrimenkul & Yatırım</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#about">Hakkımızda</a>
+                <a href="index.html#team">Ekibimiz</a>
+                <a href="index.html#contact">İletişim</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 MCD Group. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
